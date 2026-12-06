@@ -8,10 +8,10 @@ authors = [
     {name = "Ken Kundert"},
     {email = "svg_schematic@nurdletech.com"}
 ]
+license = "GPL-3.0-or-later"
 classifiers = [
         'Development Status :: 5 - Production/Stable',
         'Intended Audience :: Science/Research',
-        'License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)',
         'Natural Language :: English',
         'Operating System :: POSIX :: Linux',
         'Programming Language :: Python :: 3',
@@ -29,5 +29,5 @@ repository = "https://github.com/kenkundert/svg_schematic"
 documentation = "https://svg-schematic.readthedocs.io/en/latest/"
 
 [build-system]
-requires = ["flit_core >=2,<4"]
+requires = ["flit_core >=2"]
 build-backend = "flit_core.buildapi"
